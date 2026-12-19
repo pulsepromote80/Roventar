@@ -1683,7 +1683,7 @@ export default function DashboardPage() {
                     <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
                   </svg>
                 </StatIcon>
-                <div className="dx-biz-value mt-3">&#8377;{Number(dashboardData?.[0]?.DirectBusiness ?? dashboardData?.[0]?.DirectBussiness ?? 0).toLocaleString('en-IN')}</div>
+                <div className="dx-biz-value mt-3">${Number(dashboardData?.[0]?.DirectBusiness ?? dashboardData?.[0]?.DirectBussiness ?? 0).toLocaleString('en-IN')}</div>
                 <div className="dx-biz-label">Direct Business</div>
               </div>
             </div>
